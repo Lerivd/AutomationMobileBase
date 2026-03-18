@@ -66,6 +66,6 @@ public class SauceLabsStepDef {
 
     @Then("valido que el inicio de session es exitoso")
     public void validoQueElInicioDeSessionEsExitoso() {
-;       catalog.validarVentanaInicial();
+        catalog.validarVentanaInicial();
     }
 }

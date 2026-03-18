@@ -12,11 +12,11 @@ public class SearchScreen extends PageObject {
     @AndroidFindBy(id = "2131431007")
     private WebElement resultText;
 
-    public void clickSearchInput(){
+    public void clickSearchInput() {
         searchInput.click();
     }
 
-    public String getResultText(){
+    public String getResultText() {
         return resultText.getText();
     }
 }

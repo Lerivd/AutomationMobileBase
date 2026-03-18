@@ -14,7 +14,7 @@ public class LoginScreen extends PageObject {
     @AndroidFindBy(xpath = "//android.widget.ImageButton[@content-desc=\"Close\"]")
     private WebElement btnClose;
 
-    public void clickClose(){
+    public void clickClose() {
 
         WebDriverWait wait = new WebDriverWait(getDriver(), Duration.ofSeconds(10));
         wait.until(ExpectedConditions.elementToBeClickable(btnClose));

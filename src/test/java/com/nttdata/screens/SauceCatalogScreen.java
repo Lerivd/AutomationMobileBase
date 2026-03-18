@@ -6,13 +6,13 @@ import org.openqa.selenium.WebElement;
 
 public class SauceCatalogScreen extends PageObject {
 
-    @AndroidFindBy(id= "com.saucelabs.mydemoapp.android:id/menuIV")
+    @AndroidFindBy(id = "com.saucelabs.mydemoapp.android:id/menuIV")
     private WebElement btn_menu;
 
     @AndroidFindBy(xpath = "//android.widget.TextView[@text=\"Log In\"]")
     private WebElement btn_login;
 
-    @AndroidFindBy(id ="com.saucelabs.mydemoapp.android:id/productTV")
+    @AndroidFindBy(id = "com.saucelabs.mydemoapp.android:id/productTV")
     private WebElement lbl_product;
 
     public void clickMenu() {

@@ -21,9 +21,10 @@ public class SuaceLabsLoginSteps {
     }
 
     public void validacionLogin() {
-        Assert.assertEquals("PRODUCTS",login.getTitulo() );
-        Assert.assertTrue(login.getCountElements()>1);
+        Assert.assertEquals("PRODUCTS", login.getTitulo());
+        Assert.assertTrue(login.getCountElements() > 1);
     }
+
     public void validarPantallaLogin() {
         Assert.assertTrue(login.validarPantallaLogin());
     }

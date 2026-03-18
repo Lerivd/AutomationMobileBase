@@ -18,10 +18,12 @@ public class AirbnbSearchStepsDefs {
     public void que_me_enuentro_en_el_login_de_airbnb() {
         airbnbSearchSteps.clickClose();
     }
+
     @When("busco {string}")
     public void busco(String place) {
         airbnbSearchSteps.searchByText(place);
     }
+
     @Then("muestra el texto {string}")
     public void muestra_el_texto(String text) {
 
